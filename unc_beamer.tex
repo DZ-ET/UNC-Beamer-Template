@@ -1,0 +1,154 @@
+\documentclass[9pt]{beamer}
+
+\mode<presentation> {
+\usetheme{Boadilla}
+
+\setbeamertemplate{navigation symbols}{} % To remove the navigation symbols from the bottom of all slides uncomment this line
+}
+
+\usepackage{bm}
+\usepackage{verbatim}
+\usepackage{tikz}
+\usepackage{amsthm}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{bbm}
+\usepackage{amssymb}
+\usepackage{tikz}
+\usepackage{caption}
+\usepackage{natbib}
+\usepackage{setspace}
+\usepackage{array}
+\usepackage{geometry}
+\usepackage{accents}
+\usepackage{appendixnumberbeamer}
+\usepackage{comment}
+\usepackage{graphicx} % Allows including images
+\usepackage{booktabs} % Allows the use of \toprule, \midrule and \bottomrule in tables
+\usetikzlibrary{calc, shapes, positioning, arrows, backgrounds, trees}
+\usepackage{subcaption}
+\newcommand{\ubar}[1]{\underaccent{\bar}{#1}}
+%----------------------------------------------------------------------------------------
+\newcommand{\Perp}{\perp \!\!\!\! \perp}
+\newcommand{\nPerp}{\not\perp \!\!\!\! \perp}
+\newcommand{\Rpn}{\mathbb{R}_+^n}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\pd}{\partial}
+\newcommand{\1}{\mathbbm{1}}
+\newcommand{\qe}{\hfill \qedsymbol}
+\newcommand{\Lag}{\mathcal{L}}
+\renewcommand{\l}{\ell}
+\newcommand{\pref}{\succsim}
+\newcommand{\E}{\mathbb{E}}
+\renewcommand{\appendixname}{\texorpdfstring{\translate{Appendix}}{Appendix}}
+%	TITLE PAGE
+%----------------------------------------------------------------------------------------
+\setbeamertemplate{theorems}[numbered]
+\theoremstyle{plain}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}{Lemma}
+\newtheorem{defn}{Definition}
+\newtheorem{asmp}{Assumption}
+\newtheorem{exmp}{Example}
+\newtheorem{pr}{Problem}
+\newtheorem{ex}{Exercise}
+\newtheorem*{sol}{Solution}
+\newtheorem{rmk}{Remark}
+\newtheorem{cor}{Corollary}
+\newtheorem{prop}{Proposition}
+
+\DeclareRobustCommand{\neswarrow}{%
+  \mathrel{\text{\ooalign{$\swarrow$\cr$\nearrow$}}}%
+}
+
+\makeatletter
+\setbeamertemplate{footline}
+{
+  \leavevmode%
+  \hbox{%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=2.25ex,dp=1ex,center]{author in head/foot}%
+    \usebeamerfont{author in head/foot}\insertshortauthor
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=2.25ex,dp=1ex,center]{title in head/foot}%
+    \usebeamerfont{title in head/foot}\insertshorttitle
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=2.25ex,dp=1ex,right]{date in head/foot}%
+    %\usebeamerfont{date in head/foot}\insertshortdate{}\hspace*{2em}
+    \insertframenumber{}\hspace{1em} % / \inserttotalframenumber\hspace*{2ex}
+  \end{beamercolorbox}}%
+  \vskip0pt%
+}
+
+%% ---- Set theme and template symbols
+\setbeamertemplate{enumerate item}[square] % set enumerate item symbol
+
+%% ---- Set theme colors and link colors
+% define colors
+\definecolor{CarolinaBlue}{RGB}{75, 156, 211} % define Carolina Blue
+\definecolor{DkCarolinaBlue}{RGB}{35, 145, 210} % define Darker Carolina Blue
+\definecolor{ActionColor}{HTML}{4DB24C} % define Action Color
+% set theme colors
+\setbeamercolor*{structure}{fg=DkCarolinaBlue}  % set theme color to Carolina Blue
+\setbeamercolor{background canvas}{bg=white}  % set background color to white
+% set hyperlink colors
+\hypersetup{
+    colorlinks=true, % make links colored
+    breaklinks=true, % break hyperlinks across lines
+    allcolors=DkCarolinaBlue % set color of all links
+}
+% force links in headline and footline to be white
+\addtobeamertemplate{headline}{\hypersetup{linkcolor=white}}{} %headline
+\addtobeamertemplate{footline}{\hypersetup{linkcolor=white}}{} %footline
+%%%%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+\title[SHORT TITLE]{TITLE}
+\author{Name}
+\institute{email, etc.}
+\date{\today} % Date, can be changed to a custom date
+\makeatletter
+\newcommand{\thickhline}{%
+    \noalign {\ifnum 0=`}\fi \hrule height 1pt
+    \futurelet \reserved@a \@xhline
+}
+\newcolumntype{"}{@{\hskip\tabcolsep\vrule width 1pt\hskip\tabcolsep}}
+\makeatother
+
+\titlegraphic{\includegraphics[width=4cm] % graphic size
+    {UNC_logo} % graphic file path
+    \vspace*{-2.5cm}\hspace*{-8cm}} % graphic location
+            
+% Title slide beginning of each section
+\AtBeginSection[]{
+    \begin{frame}<beamer>
+    \frametitle{Contents}
+\tableofcontents[currentsection]
+    \end{frame}
+}
+\AtBeginSubsection[]{
+    \begin{frame}<beamer>
+    \frametitle{Contents}
+\tableofcontents[currentsection,hideothersubsections, currentsubsection]
+    \end{frame}
+}
+
+\begin{document}
+\frame{
+\titlepage
+}
+
+\frame{
+\frametitle{Motivation}
+\begin{itemize}
+    \item 
+\end{itemize}
+}
+\end{document}
+
